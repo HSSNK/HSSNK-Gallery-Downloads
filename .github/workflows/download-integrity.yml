@@ -1,0 +1,21 @@
+name: Download integrity
+on:
+  pull_request:
+    branches: [main]
+  release:
+    types: [released]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  downloads-integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify APK, signature, release manifest and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I checks/verify_release.py
