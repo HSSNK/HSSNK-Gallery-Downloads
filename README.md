@@ -2,12 +2,12 @@
 
 [Download de nieuwste stabiele APK](https://github.com/HSSNK/gallery-downloads/releases/latest/download/UnraidGallery.apk)
 
-Actuele stabiele versie: **1.1.1 (build 56)**.
+Actuele stabiele versie: **1.2.0 (build 57)**.
 
-Deze versie herstelt automatische updates via de HSSNK-downloadrepository.
-Installeer de APK eenmalig handmatig over je bestaande Gallery-app en kies
-**Bijwerken**. Verwijder de app niet en wis geen appgegevens. De bestaande
-ondertekening en app-identiteit zijn behouden.
+Nieuw: de knop **Controleer of alles veilig is** laat zien of al je foto's op de
+server staan, in welke map dan ook. Foto's die van de server zijn verwijderd kun
+je opnieuw uploaden of voortaan overslaan. Werk eerst de server bij naar 1.2.0.
+Installeer de APK over je bestaande Gallery-app en kies **Bijwerken**.
 
 De app controleert bij openen automatisch op stabiele updates, maximaal eenmaal
 per dag. Zelf controleren kan via **Account en informatie > Controleren op updates**.
