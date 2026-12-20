@@ -7,7 +7,7 @@ import re
 import subprocess
 import tempfile
 
-REPO = "HSSNK/gallery-downloads"
+REPO = "HSSNK/HSSNK-Gallery-Downloads"
 PACKAGE = "nl.hssnk.unraidgallery"
 # Public signing certificate shared by the verified v1.1.0 and v1.1.1 assets.
 CERT = "813bbac2dd85fd2ff26dceda084c22c6a0da047bfffacb95b4ee9a5bf03fb8de"

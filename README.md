@@ -1,6 +1,6 @@
 # UnraidGallery voor Android
 
-[Download de nieuwste stabiele APK](https://github.com/HSSNK/gallery-downloads/releases/latest/download/UnraidGallery.apk)
+[Download de nieuwste stabiele APK](https://github.com/HSSNK/HSSNK-Gallery-Downloads/releases/latest/download/UnraidGallery.apk)
 
 Actuele stabiele versie: **1.4.0 (build 59)**.
 
