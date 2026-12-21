@@ -2,12 +2,11 @@
 
 [Download de nieuwste stabiele APK](https://github.com/HSSNK/HSSNK-Gallery-Downloads/releases/latest/download/UnraidGallery.apk)
 
-Actuele stabiele versie: **1.4.0 (build 59)**.
+[![Actuele versie](https://img.shields.io/github/v/release/HSSNK/HSSNK-Gallery-Downloads?label=actuele%20versie)](https://github.com/HSSNK/HSSNK-Gallery-Downloads/releases/latest)
 
-Nieuw: zoeken in Media en "Spring naar" een maand, op het Dashboard hoeveel foto's
-en video's er op je server staan en hoeveel van deze telefoon, en na het opnieuw
-installeren van de app zet je je instellingen met één tik terug.
-Werk eerst de server bij naar 1.4.0.
+Wat er nieuw is staat op de pagina
+[Releases](https://github.com/HSSNK/HSSNK-Gallery-Downloads/releases/latest).
+Werk eerst de server bij naar dezelfde versie als de app.
 Installeer de APK over je bestaande Gallery-app en kies **Bijwerken**.
 
 De app controleert bij openen automatisch op stabiele updates, maximaal eenmaal
